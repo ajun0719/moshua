@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色主题（跟随系统夜间模式）：墨绿黑底 + 高对比浅字 -->
+    <color name="bg">#0F1411</color>
+    <color name="card">#18211C</color>
+    <color name="ink">#E7EFE9</color>
+    <color name="ink2">#93A69A</color>
+    <color name="accent">#5FBE93</color>
+    <color name="accent_dark">#459C75</color>
+    <color name="chip">#212C26</color>
+    <color name="chip_stroke">#35453C</color>
+    <color name="line">#283530</color>
+    <color name="preview_bg">#101813</color>
+    <color name="log_bg">#0A130F</color>
+    <color name="log_text">#9FE0B6</color>
+    <color name="danger">#F28B7F</color>
+    <color name="btn_ghost_bg">#202B25</color>
+    <color name="btn_secondary_bg">#1C3329</color>
+    <color name="chip_disabled">#1A231E</color>
+    <color name="chip_text_disabled">#5A6B60</color>
+    <color name="danger_bg">#3A1F1C</color>
+    <color name="danger_stroke">#6E332D</color>
+</resources>

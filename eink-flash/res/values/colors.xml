@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F2EFE6</color>
+    <color name="card">#FFFFFF</color>
+    <color name="ink">#18211B</color>
+    <color name="ink2">#5C6B62</color>
+    <color name="accent">#2E6B4F</color>
+    <color name="accent_dark">#23523D</color>
+    <color name="chip">#EEF2EE</color>
+    <color name="chip_stroke">#D5DED6</color>
+    <color name="line">#E3E8E2</color>
+    <color name="preview_bg">#FAF8F2</color>
+    <color name="log_bg">#10201A</color>
+    <color name="log_text">#A9E3BD</color>
+    <color name="danger">#B42318</color>
+    <!-- 下列语义色在 values-night 中有深色覆盖 -->
+    <color name="btn_ghost_bg">#F0F3F0</color>
+    <color name="btn_secondary_bg">#E9F0EA</color>
+    <color name="chip_disabled">#F1F3EF</color>
+    <color name="chip_text_disabled">#A9B3AC</color>
+    <color name="danger_bg">#FDECEA</color>
+    <color name="danger_stroke">#F3C6C0</color>
+</resources>

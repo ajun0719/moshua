@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ajun.einkflash"
+    android:versionCode="8"
+    android:versionName="3.4">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+
+    <uses-permission android:name="android.permission.NFC" />
+    <!-- 刷写会话期间唤醒并保持亮屏（避免远程控制/息屏进锁屏时 ReaderMode 失效导致找不到屏幕） -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- 由 Root 或 Shizuku 的 shell 身份 (pm grant) 授予：Android 16+ 发送 Q-Poll 私有 NCI 指令需要 WRITE_SECURE_SETTINGS -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <!-- 免 Root 通道：Shizuku（由用户自行安装并用无线调试/Root 启动服务） -->
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+
+    <uses-feature android:name="android.hardware.nfc" android:required="true" />
+
+    <!-- Shizuku 应用/服务包可见性（Android 11+） -->
+    <queries>
+        <package android:name="moe.shizuku.manager" />
+        <package android:name="moe.shizuku.server" />
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <!-- Shizuku：接收服务 binder 的 Provider（authority 必须是 <包名>.shizuku） -->
+        <meta-data
+            android:name="moe.shizuku.client.V3_SUPPORT"
+            android:value="true" />
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="com.ajun.einkflash.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".CropActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".EditorActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

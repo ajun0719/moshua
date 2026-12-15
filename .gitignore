@@ -1,0 +1,10 @@
+# 构建中间产物（build.py 生成：classes / dex / 临时 apk / 自测 raw+lzo / debug.keystore）
+eink-flash/build/
+# 签名产物附属文件
+*.idsig
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+__pycache__/
